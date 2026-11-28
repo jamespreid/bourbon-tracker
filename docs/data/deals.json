@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:00:46Z",
+  "generated_at": "2026-11-28T14:00:47Z",
   "sample": false,
   "products": [
     {
@@ -172,6 +172,15 @@
     }
   ],
   "listings": [
+    {
+      "product": "Blanton's Original",
+      "title": "(BFCM) Blanton's Single Barrel Bourbon (Limit 1 Per Customer)",
+      "price": 79.99,
+      "retailer": "Nestor Liquor (LA \u2014 independent)",
+      "url": "https://nestorliquor.com/products/bfcm-blantons-single-barrel-bourbon-limit-1-per-customer",
+      "tier": "STEAL",
+      "note": null
+    },
     {
       "product": "Blanton's Original",
       "title": "Blanton's Single Barrel Bourbon",

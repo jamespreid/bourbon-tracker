@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:00:49Z",
+  "generated_at": "2026-11-30T18:00:49Z",
   "sample": false,
   "products": [
     {
@@ -242,15 +242,6 @@
       "retailer": "Nestor Liquor (LA \u2014 independent)",
       "url": "https://nestorliquor.com/products/stagg-kentucky-straight-bourbon-batch-26d-122-1-proof",
       "tier": "FAIR",
-      "note": null
-    },
-    {
-      "product": "Weller Full Proof",
-      "title": "(BFCM) W.L. Weller Full Proof (Limit 1 Per Customer)",
-      "price": 79.99,
-      "retailer": "Nestor Liquor (LA \u2014 independent)",
-      "url": "https://nestorliquor.com/products/bfcm-w-l-weller-full-proof-limit-1-per-customer",
-      "tier": "STEAL",
       "note": null
     }
   ]

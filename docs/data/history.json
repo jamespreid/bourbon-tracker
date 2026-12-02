@@ -399,6 +399,11 @@
       "d": "2026-12-01",
       "p": 54.5,
       "r": "Bitters & Bottles (SF \u2014 independent)"
+    },
+    {
+      "d": "2026-12-02",
+      "p": 54.5,
+      "r": "Bitters & Bottles (SF \u2014 independent)"
     }
   ],
   "Blanton's Original": [
@@ -709,6 +714,11 @@
     },
     {
       "d": "2026-12-01",
+      "p": 79.99,
+      "r": "Nestor Liquor (LA \u2014 independent)"
+    },
+    {
+      "d": "2026-12-02",
       "p": 79.99,
       "r": "Nestor Liquor (LA \u2014 independent)"
     }
@@ -1153,6 +1163,11 @@
       "d": "2026-12-01",
       "p": 169.99,
       "r": "Nestor Liquor (LA \u2014 independent)"
+    },
+    {
+      "d": "2026-12-02",
+      "p": 169.99,
+      "r": "Nestor Liquor (LA \u2014 independent)"
     }
   ],
   "E.H. Taylor Small Batch": [
@@ -1373,6 +1388,11 @@
     },
     {
       "d": "2026-12-01",
+      "p": 59.5,
+      "r": "Bitters & Bottles (SF \u2014 independent)"
+    },
+    {
+      "d": "2026-12-02",
       "p": 59.5,
       "r": "Bitters & Bottles (SF \u2014 independent)"
     }
@@ -1655,6 +1675,11 @@
     },
     {
       "d": "2026-12-01",
+      "p": 129.95,
+      "r": "El Cerrito Liquor (CA \u2014 independent)"
+    },
+    {
+      "d": "2026-12-02",
       "p": 129.95,
       "r": "El Cerrito Liquor (CA \u2014 independent)"
     }
@@ -1976,6 +2001,11 @@
       "d": "2026-12-01",
       "p": 24.95,
       "r": "El Cerrito Liquor (CA \u2014 independent)"
+    },
+    {
+      "d": "2026-12-02",
+      "p": 24.95,
+      "r": "El Cerrito Liquor (CA \u2014 independent)"
     }
   ],
   "Weller Full Proof": [
@@ -1998,6 +2028,11 @@
     },
     {
       "d": "2026-12-01",
+      "p": 39.99,
+      "r": "Nestor Liquor (LA \u2014 independent)"
+    },
+    {
+      "d": "2026-12-02",
       "p": 39.99,
       "r": "Nestor Liquor (LA \u2014 independent)"
     }

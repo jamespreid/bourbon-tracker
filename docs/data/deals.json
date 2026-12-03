@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:00:49Z",
+  "generated_at": "2026-12-03T17:00:49Z",
   "sample": false,
   "products": [
     {
@@ -174,15 +174,6 @@
   "listings": [
     {
       "product": "Blanton's Original",
-      "title": "(BFCM) Blanton's Single Barrel Bourbon (Limit 1 Per Customer)",
-      "price": 79.99,
-      "retailer": "Nestor Liquor (LA \u2014 independent)",
-      "url": "https://nestorliquor.com/products/bfcm-blantons-single-barrel-bourbon-limit-1-per-customer",
-      "tier": "STEAL",
-      "note": null
-    },
-    {
-      "product": "Blanton's Original",
       "title": "Blanton's Single Barrel Bourbon",
       "price": 89.5,
       "retailer": "Bitters & Bottles (SF \u2014 independent)",
@@ -242,15 +233,6 @@
       "retailer": "Nestor Liquor (LA \u2014 independent)",
       "url": "https://nestorliquor.com/products/stagg-kentucky-straight-bourbon-batch-26d-122-1-proof",
       "tier": "FAIR",
-      "note": null
-    },
-    {
-      "product": "Weller Special Reserve",
-      "title": "(BFCM) W.L. Weller Special Reserve Bourbon Whiskey (Limit 2 Per Customer)",
-      "price": 39.99,
-      "retailer": "Nestor Liquor (LA \u2014 independent)",
-      "url": "https://nestorliquor.com/products/bfcm-w-l-weller-special-reserve-bourbon-whiskey-limit-2-per-person",
-      "tier": "GOOD",
       "note": null
     }
   ]

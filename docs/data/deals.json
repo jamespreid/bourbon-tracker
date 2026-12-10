@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:00:01Z",
+  "generated_at": "2026-12-10T12:00:03Z",
   "sample": false,
   "products": [
     {
@@ -171,5 +171,24 @@
       "priority": true
     }
   ],
-  "listings": []
+  "listings": [
+    {
+      "product": "Buffalo Trace Bourbon",
+      "title": "Buffalo Trace Kentucky Straight Bourbon Whiskey 1Lt",
+      "price": 24.95,
+      "retailer": "El Cerrito Liquor (CA \u2014 independent)",
+      "url": "https://elcerritoliquor.com/products/buffalo-trace-kentucky-straight-bourbon-whiskey-1lt",
+      "tier": "STEAL",
+      "note": null
+    },
+    {
+      "product": "Stagg (Jr.)",
+      "title": "STAGG KENTUCKY STRAIGHT BOURBON BATCH 26D 122.1 PROOF",
+      "price": 119.95,
+      "retailer": "El Cerrito Liquor (CA \u2014 independent)",
+      "url": "https://elcerritoliquor.com/products/stagg-kentucky-straight-bourbon-batch-26d-122-1-proof",
+      "tier": "GOOD",
+      "note": null
+    }
+  ]
 }

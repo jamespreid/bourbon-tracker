@@ -1872,6 +1872,11 @@
       "d": "2026-12-10",
       "p": 119.95,
       "r": "El Cerrito Liquor (CA \u2014 independent)"
+    },
+    {
+      "d": "2026-12-11",
+      "p": 119.95,
+      "r": "El Cerrito Liquor (CA \u2014 independent)"
     }
   ],
   "E.H. Taylor Barrel Proof": [
@@ -2234,6 +2239,11 @@
     },
     {
       "d": "2026-12-10",
+      "p": 24.95,
+      "r": "El Cerrito Liquor (CA \u2014 independent)"
+    },
+    {
+      "d": "2026-12-11",
       "p": 24.95,
       "r": "El Cerrito Liquor (CA \u2014 independent)"
     }

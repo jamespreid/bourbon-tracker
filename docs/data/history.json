@@ -454,6 +454,11 @@
       "d": "2026-12-13",
       "p": 54.5,
       "r": "Bitters & Bottles (SF \u2014 independent)"
+    },
+    {
+      "d": "2026-12-14",
+      "p": 54.5,
+      "r": "Bitters & Bottles (SF \u2014 independent)"
     }
   ],
   "Blanton's Original": [
@@ -814,6 +819,11 @@
     },
     {
       "d": "2026-12-13",
+      "p": 89.5,
+      "r": "Bitters & Bottles (SF \u2014 independent)"
+    },
+    {
+      "d": "2026-12-14",
       "p": 89.5,
       "r": "Bitters & Bottles (SF \u2014 independent)"
     }
@@ -1313,6 +1323,11 @@
       "d": "2026-12-13",
       "p": 169.99,
       "r": "Nestor Liquor (LA \u2014 independent)"
+    },
+    {
+      "d": "2026-12-14",
+      "p": 169.99,
+      "r": "Nestor Liquor (LA \u2014 independent)"
     }
   ],
   "E.H. Taylor Small Batch": [
@@ -1583,6 +1598,11 @@
     },
     {
       "d": "2026-12-13",
+      "p": 59.5,
+      "r": "Bitters & Bottles (SF \u2014 independent)"
+    },
+    {
+      "d": "2026-12-14",
       "p": 59.5,
       "r": "Bitters & Bottles (SF \u2014 independent)"
     }
@@ -1925,6 +1945,11 @@
     },
     {
       "d": "2026-12-13",
+      "p": 109.99,
+      "r": "Nestor Liquor (LA \u2014 independent)"
+    },
+    {
+      "d": "2026-12-14",
       "p": 109.99,
       "r": "Nestor Liquor (LA \u2014 independent)"
     }
@@ -2304,6 +2329,11 @@
     },
     {
       "d": "2026-12-13",
+      "p": 24.95,
+      "r": "El Cerrito Liquor (CA \u2014 independent)"
+    },
+    {
+      "d": "2026-12-14",
       "p": 24.95,
       "r": "El Cerrito Liquor (CA \u2014 independent)"
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:00:46Z",
+  "generated_at": "2026-12-21T04:00:46Z",
   "sample": false,
   "products": [
     {
@@ -210,19 +210,19 @@
     },
     {
       "product": "Stagg (Jr.)",
-      "title": "Stagg Kentucky Straight Bourbon Batch 26D 122.1 Proof",
-      "price": 109.99,
-      "retailer": "Nestor Liquor (LA \u2014 independent)",
-      "url": "https://nestorliquor.com/products/stagg-kentucky-straight-bourbon-batch-26d-122-1-proof",
+      "title": "STAGG KENTUCKY STRAIGHT BOURBON BATCH 26C 124.6 PROOF",
+      "price": 109.95,
+      "retailer": "El Cerrito Liquor (CA \u2014 independent)",
+      "url": "https://elcerritoliquor.com/products/stagg-kentucky-straight-bourbon-batch-26c-124-6-proof",
       "tier": "GOOD",
       "note": null
     },
     {
       "product": "Stagg (Jr.)",
-      "title": "Stagg Batch 26D 122.1 Proof Kentucky Straight Bourbon Whiskey 750ml",
-      "price": 119.95,
-      "retailer": "El Cerrito Liquor (CA \u2014 independent)",
-      "url": "https://elcerritoliquor.com/products/stagg-kentucky-straight-bourbon-batch-26d-122-1-proof",
+      "title": "Stagg Kentucky Straight Bourbon Batch 26D 122.1 Proof",
+      "price": 109.99,
+      "retailer": "Nestor Liquor (LA \u2014 independent)",
+      "url": "https://nestorliquor.com/products/stagg-kentucky-straight-bourbon-batch-26d-122-1-proof",
       "tier": "GOOD",
       "note": null
     }

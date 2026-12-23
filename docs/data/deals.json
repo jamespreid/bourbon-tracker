@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:00:48Z",
+  "generated_at": "2026-12-23T03:00:48Z",
   "sample": false,
   "products": [
     {
@@ -233,15 +233,6 @@
       "retailer": "Nestor Liquor (LA \u2014 independent)",
       "url": "https://nestorliquor.com/products/stagg-kentucky-straight-bourbon-batch-26d-122-1-proof",
       "tier": "GOOD",
-      "note": null
-    },
-    {
-      "product": "Weller Special Reserve",
-      "title": "WL Weller Special Reserve Bourbon",
-      "price": 34.5,
-      "retailer": "Bitters & Bottles (SF \u2014 independent)",
-      "url": "https://bittersandbottles.com/products/wl-weller-special-reserve-bourbon",
-      "tier": "STEAL",
       "note": null
     }
   ]

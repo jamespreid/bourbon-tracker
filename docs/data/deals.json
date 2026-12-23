@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T01:00:49Z",
+  "generated_at": "2026-12-23T02:00:48Z",
   "sample": false,
   "products": [
     {
@@ -173,6 +173,15 @@
   ],
   "listings": [
     {
+      "product": "Blanton's Original",
+      "title": "Blanton's Single Barrel Bourbon",
+      "price": 89.5,
+      "retailer": "Bitters & Bottles (SF \u2014 independent)",
+      "url": "https://bittersandbottles.com/products/blantons-single-barrel-bourbon",
+      "tier": "FAIR",
+      "note": null
+    },
+    {
       "product": "Buffalo Trace Bourbon",
       "title": "Buffalo Trace Kentucky Straight Bourbon Whiskey 1Lt",
       "price": 24.95,
@@ -224,6 +233,15 @@
       "retailer": "Nestor Liquor (LA \u2014 independent)",
       "url": "https://nestorliquor.com/products/stagg-kentucky-straight-bourbon-batch-26d-122-1-proof",
       "tier": "GOOD",
+      "note": null
+    },
+    {
+      "product": "Weller Special Reserve",
+      "title": "WL Weller Special Reserve Bourbon",
+      "price": 34.5,
+      "retailer": "Bitters & Bottles (SF \u2014 independent)",
+      "url": "https://bittersandbottles.com/products/wl-weller-special-reserve-bourbon",
+      "tier": "STEAL",
       "note": null
     }
   ]

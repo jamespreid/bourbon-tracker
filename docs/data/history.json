@@ -1588,6 +1588,11 @@
       "d": "2027-01-01",
       "p": 169.99,
       "r": "Nestor Liquor (LA \u2014 independent)"
+    },
+    {
+      "d": "2027-01-02",
+      "p": 169.99,
+      "r": "Nestor Liquor (LA \u2014 independent)"
     }
   ],
   "E.H. Taylor Small Batch": [
@@ -2392,6 +2397,11 @@
       "d": "2027-01-01",
       "p": 109.95,
       "r": "El Cerrito Liquor (CA \u2014 independent)"
+    },
+    {
+      "d": "2027-01-02",
+      "p": 109.99,
+      "r": "Nestor Liquor (LA \u2014 independent)"
     }
   ],
   "E.H. Taylor Barrel Proof": [

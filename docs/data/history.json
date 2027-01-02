@@ -544,6 +544,11 @@
       "d": "2026-12-31",
       "p": 54.5,
       "r": "Bitters & Bottles (SF \u2014 independent)"
+    },
+    {
+      "d": "2027-01-01",
+      "p": 54.5,
+      "r": "Bitters & Bottles (SF \u2014 independent)"
     }
   ],
   "Blanton's Original": [
@@ -984,6 +989,11 @@
     },
     {
       "d": "2026-12-31",
+      "p": 89.5,
+      "r": "Bitters & Bottles (SF \u2014 independent)"
+    },
+    {
+      "d": "2027-01-01",
       "p": 89.5,
       "r": "Bitters & Bottles (SF \u2014 independent)"
     }
@@ -1935,6 +1945,11 @@
       "d": "2026-12-31",
       "p": 49.99,
       "r": "Nestor Liquor (LA \u2014 independent)"
+    },
+    {
+      "d": "2027-01-01",
+      "p": 59.5,
+      "r": "Bitters & Bottles (SF \u2014 independent)"
     }
   ],
   "Stagg (Jr.)": [
